@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
-import type { Movie } from "../types/movie";
-import { getPopularMovies } from "../services/tmdb";
+import type { Movie } from "../types/movie"; // importando o tipo Movie do arquivo de tipos
+import { getPopularMovies } from "../services/tmdb"; // importando a função que busca os filmes populares da API
 import MovieGrid from "../components/MovieGrid";
 import Pagination from "../components/Pagination";
 import StatusMessage from "../components/StatusMessage";

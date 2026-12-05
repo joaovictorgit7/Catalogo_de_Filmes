@@ -33,7 +33,7 @@ function Details() {
       </button>
       <MovieDetails movie={movie} />
     </main>
-  );
+  );  
 }
 
 export default Details;
